@@ -1,0 +1,38 @@
+=================================================================
+   FEDERAL SPENDING ANALYTICS — EXECUTIVE SUMMARY REPORT
+=================================================================
+   Generated  : 2026-06-15 20:14:03
+   Total Awards: 3,000  |  Total Obligated: $24.30B
+   Cost Anomalies: 41 (1.4% of awards)
+
+── AGENCY SPENDING RANKINGS ──────────────────────────────
+  Rank 1  DoD         $10,887.9M  Variance: -0.1%  Anomalies: 5
+  Rank 2  HHS         $ 4,670.8M  Variance: -0.2%  Anomalies: 5
+  Rank 3  DHS         $ 3,042.7M  Variance: -0.2%  Anomalies: 6
+  Rank 4  VA          $ 2,295.4M  Variance: -0.3%  Anomalies: 10
+  Rank 5  Treasury    $ 1,707.4M  Variance: -0.3%  Anomalies: 7
+  Rank 6  DOJ         $ 1,073.4M  Variance: +0.1%  Anomalies: 6
+  Rank 7  DOC         $   622.6M  Variance: +0.0%  Anomalies: 2
+
+── TOP 10 COST ANOMALIES (>20% Variance) ─────────────────
+  AWARD-2024-02557  DOJ    Litigation              OVER by 27.6%  FY2024
+  AWARD-2025-01123  HHS    Public Health           UNDER by 26.5%  FY2025
+  AWARD-2025-00927  VA     IT Modernization        UNDER by 26.5%  FY2025
+  AWARD-2022-00070  HHS    Public Health           OVER by 25.4%  FY2022
+  AWARD-2025-02970  DOJ    Litigation              UNDER by 25.2%  FY2025
+  AWARD-2021-01745  Treasury  Debt Management         UNDER by 25.0%  FY2021
+  AWARD-2024-00915  VA     Benefits                UNDER by 24.4%  FY2024
+  AWARD-2022-00337  Treasury  Tax Admin               OVER by 23.4%  FY2022
+  AWARD-2025-02138  DHS    Immigration             UNDER by 23.4%  FY2025
+  AWARD-2023-01161  VA     Healthcare              OVER by 22.5%  FY2023
+
+── MOST EFFICIENT PROGRAM AREAS (Low Variance) ───────────
+  Rank 1  Debt Management            (Treasury)  Avg Variance: -0.20%
+  Rank 2  IT Modernization           (VA)  Avg Variance: -0.43%
+  Rank 3  Facilities                 (DoD)  Avg Variance: -1.42%
+  Rank 4  R&D                        (DoD)  Avg Variance: +0.83%
+  Rank 5  Tax Admin                  (Treasury)  Avg Variance: -0.21%
+
+=================================================================
+   END OF REPORT
+=================================================================
